@@ -8,7 +8,14 @@ This is an independent tool developed from an AivisVoiceBridge integration exper
 
 The experiment used Windows 11, WSL2 Ubuntu 26.04 LTS, and Windows PowerShell 5.1 with Windows interoperability enabled. Use the same WSL user and D-Bus session as the consuming application.
 
-Run the following in the extracted project directory:
+Clone the repository in WSL2, or extract the GitHub release source archive:
+
+```bash
+git clone https://github.com/tobiishundei/windows-media-bridge.git
+cd windows-media-bridge
+```
+
+Run the following in the project directory:
 
 ```bash
 chmod +x install.sh start.sh
@@ -32,7 +39,7 @@ Stop with Ctrl+C. The process exposes the MPRIS name only while it is running.
 
 Track information and artwork worked in browser-based Apple Music, YouTube Music, Spotify, and Amazon Music in the reported experiment. The Windows Media Player provided track metadata, but its artwork remains unresolved; djay only provided playback status in the reported test. Results may depend on application versions and settings.
 
-The unified 0.2.0 release candidate still needs a real Windows/WSL regression test.
+The unified 0.2.0 release candidate passed the reported Windows/WSL regression checks, including metadata, artwork, playback status, AVB/OBS integration and restart. Version 0.2.0 retains the tested functional code.
 
 ## Limitations
 
@@ -42,7 +49,7 @@ The unified 0.2.0 release candidate still needs a real Windows/WSL regression te
 - The polling interval is about 750 ms plus API processing time.
 - Known JPEG, PNG, GIF, and WebP payloads are retained. Other recognizable formats are converted to PNG (up to 1024 x 1024 pixels). Image payloads are limited to 4 MiB. Artwork is saved in a temporary WSL directory and normally removed on exit.
 - No audio is transmitted. For OBS Studio, capture Windows music audio directly and WSL audio separately.
-- The program is experimental. It may emit local logs containing media info; review logs before sharing.
+- Version 0.2.0 is the first public release. Compatibility limitations still apply. The program may emit local logs containing media info; review logs before sharing.
 
 ## Diagnostics and tests
 

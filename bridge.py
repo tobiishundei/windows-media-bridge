@@ -17,7 +17,7 @@ import time
 from gi.repository import Gio, GLib
 from PIL import Image
 
-VERSION = "0.2.0-rc1"
+VERSION = "0.2.0"
 MAX_ARTWORK_BYTES = 4 * 1024 * 1024
 MAX_ARTWORK_PIXELS = 4096 * 4096
 MAX_ARTWORK_DIMENSION = 1024

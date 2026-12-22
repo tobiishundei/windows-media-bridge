@@ -26,7 +26,14 @@ GPU、Docker、音声合成エンジン、OBS、AVBはいずれも本ツール�
 
 ## インストール
 
-このリポジトリを取得して展開したフォルダーで、Ubuntuのターミナルから実行します。
+WSL2のUbuntuターミナルから、このリポジトリを取得します。
+
+```bash
+git clone https://github.com/tobiishundei/windows-media-bridge.git
+cd windows-media-bridge
+```
+
+GitHub Releasesのソースアーカイブを展開して利用することもできます。
 
 ```bash
 chmod +x install.sh start.sh
@@ -63,7 +70,7 @@ playerctl --player=windows_media metadata --format '{{artist}} - {{title}}'
 
 ## 検証済み音楽サービス
 
-次の結果は、v0.1.0に互換性・画像取得・画像変換の修正を適用した実機での報告です。統合版v0.2.0-rc1の再検証は公開前に実施します。
+次の結果は、実験版に互換性・画像取得・画像変換の修正を適用した実機での報告です。統合候補v0.2.0-rc1でも楽曲・画像取得、曲切り替え、AVB／OBS連携、終了・再起動、WSL2再起動後の動作を確認済みです。
 
 | サービス／アプリ | 楽曲情報 | アルバムアート |
 | --- | --- | --- |
@@ -87,7 +94,7 @@ playerctl --player=windows_media metadata --format '{{artist}} - {{title}}'
 - JPEG・PNG・GIF・WebPはそのまま公開します。その他のPillowで読み取れる画像形式はPNGに変換します（最大1024×1024ピクセル、画像データは4 MiB以下）。Windows標準メディアプレーヤーの画像形式は未特定です。
 - 画像はWSL内の一時ディレクトリに保存し、最大16ファイルを保持します。正常終了時に削除されます。
 - 楽曲名などはターミナルに記録されます。ログを共有する際は内容をご確認ください。
-- 現段階では実験的なリリース候補です。自動起動やWindowsの音声制御機能はありません。
+- v0.2.0は初回正式公開版です。ただし動作環境やアプリの互換性には制約があります。自動起動やWindowsの音声制御機能はありません。
 
 ## トラブルシューティング
 
@@ -117,7 +124,7 @@ Windows APIを使わない診断モード:
 ## 関連ガイド
 
 - [AivisVoiceBridge・Windows版OBSとの連携](docs/WSL-OBS-AVB.md)
-- [公開前の実機確認](docs/VALIDATION.md)
+- [実機検証結果](docs/VALIDATION.md)
 
 ## 参考資料
 

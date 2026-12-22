@@ -8,7 +8,7 @@
 - WSL2 / Ubuntu 26.04 LTS
 - Docker Engine + NVIDIA Container Toolkit（音声合成エンジン用）
 - AivisSpeech Engine、VOICEVOX Engine
-- WSL版AivisVoiceBridge
+- WSL版[AivisVoiceBridge](https://github.com/tobiishundei/AivisVoiceBridge)
 - Windows版OBS Studio
 - Windows側ブラウザで音楽を再生
 - Windows Media Bridgeで楽曲情報のみをWSL側に連携

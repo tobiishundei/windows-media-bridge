@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0-rc1 — release candidate
+## 0.2.0 — first public release (2026-12-23)
 
 - Separate project name: Windows Media Bridge.
 - Consolidate the MPRIS compatibility settings tested with playerctl 2.4.1.
@@ -10,7 +10,7 @@
 - Add installation and launch helpers, version output, documentation, and offline unit tests.
 - Retain read-only operation and local-only data handling.
 
-The standalone package needs a regression test on Windows 11 / WSL2. Windows Media Player artwork remains unresolved.
+The unified release candidate passed offline tests, a D-Bus/playerctl demo on native Ubuntu, and reported Windows 11 / WSL2 regression checks, including restart and AVB/OBS integration. Windows Media Player artwork remains unresolved.
 
 ## 0.1.0 — experimental AVB Windows Media Bridge
 
